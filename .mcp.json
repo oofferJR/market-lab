@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "market-lab": {
+      "command": ".venv312/bin/python",
+      "args": ["lab/ai/mcp_server.py"]
+    }
+  }
+}

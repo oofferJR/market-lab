@@ -1,0 +1,42 @@
+{
+ "series": [
+  {
+   "ticker": "KXEFFTARIFF",
+   "title": "What will the US effective tariff rate be?",
+   "category": "Politics",
+   "frequency": "one_off",
+   "tags": [
+    "Growth",
+    "Trump"
+   ]
+  },
+  {
+   "ticker": "KXTARIFFREVENUE",
+   "title": "Tariff revenue",
+   "category": "Politics",
+   "frequency": "custom",
+   "tags": [
+    "Growth",
+    "Trump"
+   ]
+  },
+  {
+   "ticker": "KXCPI",
+   "title": "CPI",
+   "category": "Economics",
+   "frequency": "monthly",
+   "tags": [
+    "Inflation"
+   ]
+  },
+  {
+   "ticker": "KXFED",
+   "title": "Fed funds rate",
+   "category": "Economics",
+   "frequency": "custom",
+   "tags": [
+    "Fed"
+   ]
+  }
+ ]
+}

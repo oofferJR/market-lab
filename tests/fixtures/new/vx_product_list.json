@@ -1,0 +1,56 @@
+{
+ "2026": [
+  {
+   "product_display": "VX+VXT/F6",
+   "expire_date": "2026-01-21",
+   "contract_dt": "2026-01-21",
+   "futures_root": "VX",
+   "duration_type": "M",
+   "path": "data/us/futures/market_statistics/historical_data/VX/VX_2026-01-21.csv"
+  },
+  {
+   "product_display": "VX+VXT/G6",
+   "expire_date": "2026-02-18",
+   "contract_dt": "2026-02-18",
+   "futures_root": "VX",
+   "duration_type": "M",
+   "path": "data/us/futures/market_statistics/historical_data/VX/VX_2026-02-18.csv"
+  },
+  {
+   "product_display": "VX+VXT01/F6",
+   "expire_date": "2026-01-07",
+   "contract_dt": "2026-01-07",
+   "futures_root": "VX",
+   "duration_type": "W",
+   "path": "data/us/futures/market_statistics/historical_data/VX/VX_2026-01-07.csv"
+  }
+ ],
+ "2025": [
+  {
+   "product_display": "VX+VXT/X5",
+   "expire_date": "2025-11-19",
+   "contract_dt": "2025-11-19",
+   "futures_root": "VX",
+   "duration_type": "M",
+   "path": "data/us/futures/market_statistics/historical_data/VX/VX_2025-11-19.csv"
+  },
+  {
+   "product_display": "VX+VXT/Z5",
+   "expire_date": "2025-12-17",
+   "contract_dt": "2025-12-17",
+   "futures_root": "VX",
+   "duration_type": "M",
+   "path": "data/us/futures/market_statistics/historical_data/VX/VX_2025-12-17.csv"
+  }
+ ],
+ "2013": [
+  {
+   "product_display": "VX+VXT/F3",
+   "expire_date": "2013-01-16",
+   "contract_dt": "2013-01-16",
+   "futures_root": "VX",
+   "duration_type": "M",
+   "path": "data/us/futures/market_statistics/historical_data/VX/VX_2013-01-16.csv"
+  }
+ ]
+}

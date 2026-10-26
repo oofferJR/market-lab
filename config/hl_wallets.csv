@@ -1,0 +1,10 @@
+# Hyperliquid wallets to watch (public on-chain data). Columns: address,label,source_url
+# Lines starting with # are ignored. Attributions come from press / on-chain analytics reporting
+# (Arkham, Lookonchain, Hypurrscan) and are NOT confirmed identities; treat labels as nicknames.
+# Selection bias: these wallets are famous BECAUSE of big trades; any copy-trade study on them is
+# biased toward past winners/losers that made the news. Use the placebo and judge out-of-sample.
+address,label,source_url
+0xb317d2bc2d3d2df5fa441b5bae0ab9d8b07283ae,1010_btc_short_whale_0xb317 (pre-2025-10-10 crash BTC short; Arkham ~$190-200M BTC+ETH; liquidated ETH long 2026-01-31),https://news.bitcoin.com/hyperliquid-whale-reloads-121m-bitcoin-short-at-10x-leverage/
+0x2ea18c23f72a4b6172c55b411823cdc5335923f4,1010_eth_short_whale_0x2ea1 (Lookonchain 'BitcoinOG' 12x ETH short ~$330M on 2025-10-10; same cluster as 0xb317),https://blockchain.news/flashnews/eth-eth-whale-opens-330m-12x-short-on-hyperliquid
+0x5078c2fbea2b2ad61bc840bc023e35fce56bedb6,james_wynn (Arkham tag; ~$100M 40x BTC long liquidated 2025-05/06),https://decrypt.co/322938/hyperliquid-trader-liquidated-100-million-bitcoin-bet-unravels
+0xf3f496c9486be5924a93d67e98298733bb47057c,eth_50x_whale (2025-03-12 ETH 50x long; HLP lost ~$4M on its liquidation),https://info.arkm.com/research/hyperliquid-whale-passes-4m-loss-to-hlp-vault

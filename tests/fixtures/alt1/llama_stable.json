@@ -1,0 +1,26 @@
+[
+ {
+  "date": "1792627200",
+  "totalCirculatingUSD": {
+   "peggedUSD": 303687669793
+  }
+ },
+ {
+  "date": "1792713600",
+  "totalCirculatingUSD": {
+   "peggedUSD": 303248945754
+  }
+ },
+ {
+  "date": "1792800000",
+  "totalCirculatingUSD": {
+   "peggedUSD": 302802401433
+  }
+ },
+ {
+  "date": "1792886400",
+  "totalCirculatingUSD": {
+   "peggedUSD": 302616163952.94
+  }
+ }
+]

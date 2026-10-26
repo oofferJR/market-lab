@@ -1,0 +1,50 @@
+{
+ "events": [
+  {
+   "id": "626860",
+   "slug": "how-many-fed-rate-hikes-in-2026-20260623190717369",
+   "title": "How many Fed rate hikes in 2026?",
+   "closed": false,
+   "markets": [
+    {
+     "id": "2657588",
+     "conditionId": "0x37f3cb5add233997c557c3efb2b129333d6f21f77f38852acd9658e047a8b857",
+     "question": "Will no Fed rate hikes happen in 2026?",
+     "slug": "will-no-fed-rate-hikes-happen-in-2026-20260623190852889",
+     "startDate": "2026-06-23T21:39:59.612972Z",
+     "endDate": "2026-12-31T23:59:00Z",
+     "closedTime": "2026-09-16 20:05:42+00",
+     "umaEndDate": "2026-09-16T20:05:42Z",
+     "updatedAt": "2026-10-07T20:03:12.035911Z",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "outcomePrices": "[\"0\", \"1\"]",
+     "clobTokenIds": "[\"48212098145377740184408589903036063734331037416987012205504249316343292412966\", \"49366742844113952805953357142158968826366542581929740159663164366519356797395\"]",
+     "volumeNum": 140419.60613400003,
+     "volume": "140419.60613400003",
+     "closed": true,
+     "groupItemTitle": "0 (0 bps)"
+    },
+    {
+     "id": "2657589",
+     "conditionId": "0x9db8905bffc0df478b336591504245614c631976329df65efd7609f32167a693",
+     "question": "Will 1 Fed rate hike happen in 2026?",
+     "slug": "will-1-fed-rate-hike-happen-in-2026-20260623190852890",
+     "startDate": "2026-06-23T20:31:27.380632Z",
+     "endDate": "2026-12-31T23:59:00Z",
+     "updatedAt": "2026-10-25T05:06:37.286528Z",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "outcomePrices": "[\"0.235\", \"0.765\"]",
+     "clobTokenIds": "[\"10794185539938166264529978232135935848891793868408465101932418600198129428212\", \"35414596740213378069170625791446991875990905907136131620747277699691527960887\"]",
+     "volumeNum": 530156.886004,
+     "volume": "530156.886004",
+     "closed": false,
+     "groupItemTitle": "1 (25 bps)"
+    }
+   ]
+  }
+ ],
+ "pagination": {
+  "hasMore": false,
+  "totalResults": 2
+ }
+}

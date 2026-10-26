@@ -1,0 +1,22 @@
+# rebuilt locally (zsh scripts/install_mcp.sh)
+.venv/
+.venv312/
+.venv-tools/
+.pythons/
+__pycache__/
+*.pyc
+
+# the data lake, downloads and outputs: rebuilt by `python -m lab.update`
+/data/
+/output/
+
+# never commit secrets (keys live in the macOS Keychain or ~/.config/market-lab/keys.env)
+.env
+*.env
+keys.env
+
+# local Claude Code state
+.claude/.cc-writes/
+.claude/settings.local.json
+
+.DS_Store

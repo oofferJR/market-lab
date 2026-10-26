@@ -1,0 +1,238 @@
+{
+  "ratios": [
+    {
+      "name": "TOTAL PUT/CALL RATIO",
+      "value": "1.05"
+    },
+    {
+      "name": "INDEX PUT/CALL RATIO",
+      "value": "1.05"
+    },
+    {
+      "name": "EXCHANGE TRADED PRODUCTS PUT/CALL RATIO",
+      "value": "1.89"
+    },
+    {
+      "name": "EQUITY PUT/CALL RATIO",
+      "value": "0.70"
+    },
+    {
+      "name": "CBOE VOLATILITY INDEX (VIX) PUT/CALL RATIO",
+      "value": "0.16"
+    },
+    {
+      "name": "SPX + SPXW PUT/CALL RATIO",
+      "value": "1.75"
+    },
+    {
+      "name": "OEX PUT/CALL RATIO",
+      "value": "3.49"
+    },
+    {
+      "name": "MRUT PUT/CALL RATIO",
+      "value": "0.00"
+    },
+    {
+      "name": "MXEA PUT/CALL RATIO",
+      "value": "6.00"
+    },
+    {
+      "name": "MXEF PUT/CALL RATIO",
+      "value": "184.00"
+    },
+    {
+      "name": "MXACW PUT/CALL RATIO",
+      "value": "0.00"
+    },
+    {
+      "name": "MXWLD PUT/CALL RATIO",
+      "value": "0.00"
+    },
+    {
+      "name": "MXUSA PUT/CALL RATIO",
+      "value": "0.00"
+    }
+  ],
+  "SUM OF ALL PRODUCTS": [
+    {
+      "name": "VOLUME",
+      "call": 1456874,
+      "put": 1534921,
+      "total": 2991795
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 145033661,
+      "put": 151632568,
+      "total": 296666229
+    }
+  ],
+  "INDEX OPTIONS": [
+    {
+      "name": "VOLUME",
+      "call": 737331,
+      "put": 772590,
+      "total": 1509921
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 11679586,
+      "put": 14443596,
+      "total": 26123182
+    }
+  ],
+  "EXCHANGE TRADED PRODUCTS": [
+    {
+      "name": "VOLUME",
+      "call": 219972,
+      "put": 414850,
+      "total": 634822
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 38012429,
+      "put": 56691675,
+      "total": 94704104
+    }
+  ],
+  "EQUITY OPTIONS": [
+    {
+      "name": "VOLUME",
+      "call": 499571,
+      "put": 347481,
+      "total": 847052
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 95341646,
+      "put": 80497297,
+      "total": 175838943
+    }
+  ],
+  "CBOE VOLATILITY INDEX (VIX)": [
+    {
+      "name": "VOLUME",
+      "call": 261136,
+      "put": 43027,
+      "total": 304163
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 5726360,
+      "put": 1872091,
+      "total": 7598451
+    }
+  ],
+  "SPX + SPXW": [
+    {
+      "name": "VOLUME",
+      "call": 403679,
+      "put": 705496,
+      "total": 1109175
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 4868638,
+      "put": 11804089,
+      "total": 16672727
+    }
+  ],
+  "OEX": [
+    {
+      "name": "VOLUME",
+      "call": 172,
+      "put": 601,
+      "total": 773
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 3679,
+      "put": 4445,
+      "total": 8124
+    }
+  ],
+  "MRUT": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    }
+  ],
+  "MXEA": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 6,
+      "total": 6
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 4994,
+      "put": 7289,
+      "total": 12283
+    }
+  ],
+  "MXEF": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 184,
+      "total": 184
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 11499,
+      "put": 11414,
+      "total": 22913
+    }
+  ],
+  "MXACW": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    }
+  ],
+  "MXWLD": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    }
+  ],
+  "MXUSA": [
+    {
+      "name": "VOLUME",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    },
+    {
+      "name": "OPEN INTEREST",
+      "call": 0,
+      "put": 0,
+      "total": 0
+    }
+  ]
+}

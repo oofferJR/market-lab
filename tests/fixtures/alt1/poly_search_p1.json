@@ -1,0 +1,64 @@
+{
+ "events": [
+  {
+   "id": "51456",
+   "slug": "how-many-fed-rate-cuts-in-2026",
+   "title": "How many Fed rate cuts in 2026?",
+   "closed": false,
+   "markets": [
+    {
+     "id": "616902",
+     "conditionId": "0xd4e77ba6f29fc093509d24f508631abd445ecf506bbdc9c4c80e60256a318527",
+     "question": "Will no Fed rate cuts happen in 2026?",
+     "slug": "will-no-fed-rate-cuts-happen-in-2026",
+     "startDate": "2025-09-29T22:24:45.988997Z",
+     "endDate": "2027-01-01T04:59:00Z",
+     "updatedAt": "2026-10-25T05:06:37.286528Z",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "outcomePrices": "[\"0.969\", \"0.031\"]",
+     "clobTokenIds": "[\"12403602920039269077597917340921667997547115084613238528792639013246536343316\", \"21294592205022969346730955103773391901993330222644504059576935265667917187903\"]",
+     "volumeNum": 9111801.257829998,
+     "volume": "9111801.257829998",
+     "closed": false,
+     "groupItemTitle": "0 (0 bps)"
+    },
+    {
+     "id": "616903",
+     "conditionId": "0x5e082f0b57f47a29044aa35b4c5658393122e659d5feae521c06b57cdd7f905c",
+     "question": "Will 1 Fed rate cut happen in 2026?",
+     "slug": "will-1-fed-rate-cut-happen-in-2026",
+     "startDate": "2025-09-29T22:24:47.834711Z",
+     "endDate": "2027-01-01T04:59:00Z",
+     "updatedAt": "2026-10-25T05:06:37.286528Z",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "outcomePrices": "[\"0.0135\", \"0.9865\"]",
+     "clobTokenIds": "[\"113379839734351069617987084078322474966003108854908079701423911002443710490196\", \"48058805012599375970268777474956242772204241523361869981040579395242001094965\"]",
+     "volumeNum": 3605244.5190530005,
+     "volume": "3605244.5190530005",
+     "closed": false,
+     "groupItemTitle": "1 (25 bps)"
+    },
+    {
+     "id": "616904",
+     "conditionId": "0xe0d9f508a249e0070db06eb7d1e1fb17eb23c963f6fb722c4c3f81e23240c1cd",
+     "question": "Will 2 Fed rate cuts happen in 2026?",
+     "slug": "will-2-fed-rate-cuts-happen-in-2026",
+     "startDate": "2025-09-29T22:24:47.580779Z",
+     "endDate": "2027-01-01T04:59:00Z",
+     "updatedAt": "2026-10-25T05:06:37.286528Z",
+     "outcomes": "[\"Yes\", \"No\"]",
+     "outcomePrices": "[\"0.0035\", \"0.9965\"]",
+     "clobTokenIds": "[\"72535544017897924722695722172278828562733090748474862987195303914909938482758\", \"81407142104509110921187520775072626840789848613047331773172953370174825669358\"]",
+     "volumeNum": 3466205.7498560008,
+     "volume": "3466205.7498560008",
+     "closed": false,
+     "groupItemTitle": "2 (50 bps)"
+    }
+   ]
+  }
+ ],
+ "pagination": {
+  "hasMore": true,
+  "totalResults": 2
+ }
+}

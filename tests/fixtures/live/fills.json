@@ -1,0 +1,7 @@
+[{"id": "20261023093102123::8efc8a5f-7a2d-4d1f-9c1a-0d5a8a3c0b11", "activity_type": "FILL",
+  "transaction_time": "2026-10-23T14:31:02.456Z", "type": "fill", "price": "580.14", "qty": "1", "side": "buy",
+  "symbol": "SPY", "leaves_qty": "0", "order_id": "61e69015-8549-4bfd-b9c3-01e75843f47d", "cum_qty": "1",
+  "order_status": "filled"},
+ {"id": "20261023094602123::1b2c", "activity_type": "FILL", "transaction_time": "2026-10-23T14:46:02.001Z",
+  "type": "partial_fill", "price": "580.40", "qty": "1", "side": "sell", "symbol": "SPY", "leaves_qty": "0",
+  "order_id": "7f0c3a8e-0000-4000-8000-000000000002", "cum_qty": "1", "order_status": "filled"}]

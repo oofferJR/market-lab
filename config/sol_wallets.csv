@@ -1,0 +1,10 @@
+address,label,source_url
+# Public, labeled wallets only: each row needs a source_url where the owner (or a reputable
+# outlet) attributes the address. Optional 4th column `chain` (default solana).
+#
+# "orangie" (public Solana memecoin trader, x.com/orangie): NO address added. He has posted
+# wallets himself on X but rotates them (a new wallet per month is reported), and the only
+# current attribution found was a third-party tracker label, not his own post:
+#   DuQabFqdC9eeBULVa7TTdZYxe8vK8ct5DZr4Xcf7docy  label "orangie" on https://uwuu.ai/trader/DuQabFqdC9eeBULVa7TTdZYxe8vK8ct5DZr4Xcf7docy (UNVERIFIED)
+# Confirm an address against his own post on x.com/orangie, then add a line like:
+# <address>,orangie,https://x.com/orangie/status/<id>

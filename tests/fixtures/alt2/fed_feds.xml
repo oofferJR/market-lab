@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<rss version="2.0">
+    <channel>
+        <title>FRB: Finance and Economics Discussion Series Working Papers</title>
+        <link><![CDATA[https://www.federalreserve.gov/feeds/feeds.htm]]></link>
+        <description><![CDATA[Staff working papers in the Finance and Economics Discussion Series (FEDS) are preliminary materials circulated to stimulate discussion and critical comment. The analysis and conclusions set forth are those of the authors and do not indicate concurrence by other members of the research staff or the Board of Governors. References in publications to the Finance and Economics Discussion Series (other than acknowledgment) should be cleared with the author(s) to protect the tentative character of these papers.]]></description>
+        <language>en</language>
+        
+        <item>
+            <title>FEDS Paper: A Macroeconomic Analysis of Household Labor Supply Responses to Large Fiscal Transfers</title>
+            <link><![CDATA[https://www.federalreserve.gov/econres/feds/a-macroeconomic-analysis-of-household-labor-supply-responses-to-large-fiscal-transfers.htm]]></link>
+            <guid><![CDATA[https://www.federalreserve.gov/econres/feds/a-macroeconomic-analysis-of-household-labor-supply-responses-to-large-fiscal-transfers.htm]]></guid>
+            <description><![CDATA[<a href="https://www.federalreserve.gov/econres/isabel-cairo.htm">Isabel Cair&oacute;</a>, Shigeru Fujita, and <a href="https://www.federalreserve.gov/econres/camilo-morales-jimenez.htm">Camilo Morales-Jimenez</a><br><br>The fiscal transfers deployed during the COVID-19 pandemic were unprecedented in scale and strongly progressive. Using CPS/ASEC data, we document that the decline in employment during the pandemic was larger for low-income households and tightly linked to the intensity of transfer receipt, a pattern absent during the Global Financial Crisis. We develop and estimate a two-sector, heterogeneous-household general equilibrium model in which low-income households are borrowing-constrained in normal times but can save out of sufficiently large transfers. Because preferences permit wealth effects on labor supply, transfers both reduce labor supply and raise consumption, and a dollar of transfers is split roughly evenly between the two margins. We find that the effects of transfers are state-dependent: because the borrowing constraint binds more tightly in a deeper recession, the same transfer relaxes a tighter constraint and delivers an employment and consumption response about 40 to 50 percent larger during the pandemic than when the same transfer is introduced in the steady state. In the model, transfers were welfare-improving for recipients, with gains diminishing as transfers increase.]]></description>
+            <category>FEDS Paper</category>
+            <pubDate><![CDATA[Wed, 14 Oct 2026 15:25:00 GMT]]></pubDate>
+        </item><item>
+            <title>FEDS Paper: Inattentive Price Setting and Inflation Under Fiscal Policy Uncertainty</title>
+            <link><![CDATA[https://www.federalreserve.gov/econres/feds/inattentive-price-setting-and-inflation-under-fiscal-policy-uncertainty.htm]]></link>
+            <guid><![CDATA[https://www.federalreserve.gov/econres/feds/inattentive-price-setting-and-inflation-under-fiscal-policy-uncertainty.htm]]></guid>
+            <description><![CDATA[Oliver Pf&auml;uti and <a href="https://www.federalreserve.gov/econres/edson-wu.htm">Edson Wu</a><br><br>How do high public debt and fiscal uncertainty interact to shape inflation? We develop a model in which firms face uncertainty about both marginal costs and fiscal policy and choose how much information to acquire before setting prices. Higher debt raises steady-state taxes, affecting attention through two opposing forces. While these taxes reduce the profit stakes of mispricing, they make desired prices more sensitive to tax fluctuations, increasing the value of information. The interaction generates a U-shaped relationship between public debt and attention, and therefore between debt and inflation volatility. Using euro-area firm-level expectations data, we document that the passthrough of expected input-cost growth into expected selling-price growth rises systematically with a country&#39;s debt-to-GDP ratio, consistent with the model. In the calibrated general-equilibrium model, an increase in debt from 100% to 175% of GDP raises inflation volatility by about 20%, mainly because firms reallocate attention toward fiscal shocks.]]></description>
+            <category>FEDS Paper</category>
+            <pubDate><![CDATA[Tue, 13 Oct 2026 12:30:00 GMT]]></pubDate>
+        </item>
+        
+    </channel>
+</rss>

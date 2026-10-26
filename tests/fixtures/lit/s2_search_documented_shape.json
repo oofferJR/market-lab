@@ -1,0 +1,18 @@
+{"_note": "NOT a live capture: keyless Semantic Scholar returned HTTP 429 on every attempt (2026-10-25/26). Field names and nesting follow the Graph API docs for /graph/v1/paper/search with fields=paperId,title,abstract,authors,year,publicationDate,venue,externalIds,url,openAccessPdf,journal; paper metadata is real, paperIds are placeholders. Replace with a live response once a key is set.",
+ "total": 2, "offset": 0, "next": 2,
+ "data": [
+  {"paperId": "0000000000000000000000000000000000000001", "externalIds": {"DOI": "10.1016/j.jfineco.2011.11.003", "MAG": "2124479173", "CorpusId": 1},
+   "url": "https://www.semanticscholar.org/paper/0000000000000000000000000000000000000001", "title": "Time Series Momentum",
+   "abstract": "We document significant time series momentum in equity index, currency, commodity, and bond futures for each of the 58 liquid instruments we consider. We find persistence in returns for one to 12 months that partially reverses over longer horizons.",
+   "venue": "Journal of Financial Economics", "year": 2012, "publicationDate": "2012-05-01",
+   "journal": {"name": "Journal of Financial Economics", "volume": "104", "pages": "228-250"},
+   "openAccessPdf": null,
+   "authors": [{"authorId": "1", "name": "T. Moskowitz"}, {"authorId": "2", "name": "Yao Hua Ooi"}, {"authorId": "3", "name": "L. Pedersen"}]},
+  {"paperId": "0000000000000000000000000000000000000002", "externalIds": {"ArXiv": "1904.04912", "DBLP": "journals/corr/abs-1904-04912", "CorpusId": 2},
+   "url": "https://www.semanticscholar.org/paper/0000000000000000000000000000000000000002", "title": "Enhancing Time Series Momentum Strategies Using Deep Neural Networks",
+   "abstract": "While time series momentum is a well-studied phenomenon in finance, common strategies require the explicit definition of both a trend estimator and a position sizing rule.",
+   "venue": "The Journal of Financial Data Science", "year": 2019, "publicationDate": "2019-04-09",
+   "journal": {"name": "The Journal of Financial Data Science"},
+   "openAccessPdf": {"url": "https://arxiv.org/pdf/1904.04912", "status": "GREEN"},
+   "authors": [{"authorId": "4", "name": "Bryan Lim"}, {"authorId": "5", "name": "Stefan Zohren"}, {"authorId": "6", "name": "Stephen J. Roberts"}]}
+ ]}

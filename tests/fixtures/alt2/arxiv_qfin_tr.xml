@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Y3ataDsfz1aecjqVzYNQh8/bFnY</id>
+  <title>arXiv Query: search_query=cat:q-fin.TR&amp;id_list=&amp;start=0&amp;max_results=2</title>
+  <updated>2026-10-25T04:58:37Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=cat:q-fin.TR&amp;start=0&amp;max_results=2&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>2</opensearch:itemsPerPage>
+  <opensearch:totalResults>2437</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2610.31141v1</id>
+    <title>Intraday Forecasting Ability and Liquidity Provision of Institutional Traders</title>
+    <updated>2026-10-22T12:00:42Z</updated>
+    <link href="https://arxiv.org/abs/2610.31141v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.31141v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This study uses a high-frequency dataset from a stock exchange to examine how forecasting ability and liquidity provision relate to institutional traders' proprietary intraday profitability. We discover persistent forecasting abilities among traders. Specifically, we demonstrate that hypothetical flow-following strategies based on the execution flows of these skillful traders yield annualized Sharpe ratios ranging from 16 to 63 across various trading frequencies. We match buy and sell executions into positions, linking realized profit and loss (P&amp;L) to horizon-matched forecasting proxies and the liquidity roles of both executions. Our findings indicate a direct correlation between improved forecasting ability and profitability, where a one-standard-deviation increase in the forecasting ability proxy is associated with 1.02 -- 1.19 currency units higher P&amp;L per matched position. Additionally, we measure liquidity-provision intensity within a matched position by its number of passive executions: zero, one, or two. In these regressions, P&amp;L is 1.28 -- 1.31 currency units higher for one passive execution than for none, and a further 3.79 -- 3.82 higher for two than for one, underscoring the significant financial benefits of liquidity provision.</summary>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.GN" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-22T12:00:42Z</published>
+    <arxiv:comment>141 pages, 16 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.TR"/>
+    <author>
+      <name>Xinlei Hao</name>
+    </author>
+    <author>
+      <name>Jiajun Guo</name>
+    </author>
+    <author>
+      <name>Jussi Keppo</name>
+    </author>
+    <author>
+      <name>Xianhua Peng</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2610.30891v1</id>
+    <title>Equilibria and Learning in Competitive Market Making</title>
+    <updated>2026-10-22T08:09:05Z</updated>
+    <link href="https://arxiv.org/abs/2610.30891v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2610.30891v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We propose a market-making game played among $N \ge 2$ strategic market makers and a single non-strategic representative trader. In a continuous quote space, standard finite-game arguments do not apply, while non-convex and discontinuous payoffs rule out classical continuous existence results and complicate learning. Nonetheless, we characterize pure-strategy Nash equilibria (PSNEs) and show that at least one PSNE always exists under minimal assumptions on the underlying asset value distribution, and that the equilibrium bid-ask spread widens strictly with asset value volatility. To obtain a tractable learning framework, we discretize prices and, under an additional regularity condition, show that the time-averaged play of no-internal-regret learners approaches the continuous Nash price envelope as the tick size vanishes. Finally, we empirically validate our theoretical results through numerical simulations.</summary>
+    <category term="cs.GT" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-10-22T08:09:05Z</published>
+    <arxiv:comment>35 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="cs.GT"/>
+    <author>
+      <name>Matteo Onger</name>
+    </author>
+    <author>
+      <name>Luigi Foscari</name>
+    </author>
+  </entry>
+</feed>

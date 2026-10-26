@@ -1,0 +1,4 @@
+Sample rows copied verbatim from the public Massive docs (no key used):
+  minute_aggs_sample.csv  https://massive.com/docs/flat-files/options/minute-aggregates
+  day_aggs_sample.csv     https://massive.com/docs/flat-files/options/day-aggregates
+Column order as in the docs table; real files are gzipped CSV with these columns.

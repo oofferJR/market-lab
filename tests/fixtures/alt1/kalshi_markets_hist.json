@@ -1,0 +1,21 @@
+{
+ "cursor": "",
+ "markets": [
+  {
+   "ticker": "KXFED-26JUN-T3.50",
+   "event_ticker": "KXFED-26JUN",
+   "title": "Will the upper bound of the federal funds rate be above 3.50% following the Fed's Jun 17, 2026 meeting?",
+   "subtitle": "3.50%",
+   "yes_sub_title": "Above 3.50%",
+   "open_time": "2025-08-06T14:30:00Z",
+   "close_time": "2026-06-17T17:55:00Z",
+   "status": "finalized",
+   "result": "yes",
+   "settlement_ts": "2026-06-17T18:36:43.398382Z",
+   "volume_fp": "281496.14",
+   "open_interest_fp": "0.00",
+   "last_price_dollars": "0.9900",
+   "market_type": "binary"
+  }
+ ]
+}

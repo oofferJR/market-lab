@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/SuOYf9IVfuELhPPKyczujcNSj2E</id>
+  <title>arXiv Query: search_query=all:"time series momentum" AND cat:q-fin.*&amp;id_list=&amp;start=0&amp;max_results=3</title>
+  <updated>2026-10-25T06:01:44Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22time+series+momentum%22+AND+cat:q-fin.*&amp;start=0&amp;max_results=3&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>3</opensearch:itemsPerPage>
+  <opensearch:totalResults>14</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1702.07374v1</id>
+    <title>Time series momentum and contrarian effects in the Chinese stock market</title>
+    <updated>2017-02-07T08:01:39Z</updated>
+    <link href="https://arxiv.org/abs/1702.07374v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1702.07374v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper concentrates on the time series momentum or contrarian effects in the Chinese stock market. We evaluate the performance of the time series momentum strategy applied to major stock indices in mainland China and explore the relation between the performance of time series momentum strategies and some firm-specific characteristics. Our findings indicate that there is a time series momentum effect in the short run and a contrarian effect in the long run in the Chinese stock market. The performances of the time series momentum and contrarian strategies are highly dependent on the look-back and holding periods and firm-specific characteristics.</summary>
+    <category term="q-fin.ST" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-02-07T08:01:39Z</published>
+    <arxiv:comment>11 Latex pages including 1 figure and 4 tables</arxiv:comment>
+    <arxiv:primary_category term="q-fin.ST"/>
+    <arxiv:journal_ref>Physica A 483, 309-318 (2017)</arxiv:journal_ref>
+    <author>
+      <name>Huai-Long Shi</name>
+      <arxiv:affiliation>ECUST</arxiv:affiliation>
+    </author>
+    <author>
+      <name>Wei-Xing Zhou</name>
+      <arxiv:affiliation>ECUST</arxiv:affiliation>
+    </author>
+    <arxiv:doi>10.1016/j.physa.2017.04.139</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1016/j.physa.2017.04.139" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1904.04912v3</id>
+    <title>Enhancing Time Series Momentum Strategies Using Deep Neural Networks</title>
+    <updated>2020-09-27T14:23:03Z</updated>
+    <link href="https://arxiv.org/abs/1904.04912v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1904.04912v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>While time series momentum is a well-studied phenomenon in finance, common strategies require the explicit definition of both a trend estimator and a position sizing rule. In this paper, we introduce Deep Momentum Networks -- a hybrid approach which injects deep learning based trading rules into the volatility scaling framework of time series momentum. The model also simultaneously learns both trend estimation and position sizing in a data-driven manner, with networks directly trained by optimising the Sharpe ratio of the signal. Backtesting on a portfolio of 88 continuous futures contracts, we demonstrate that the Sharpe-optimised LSTM improved traditional methods by more than two times in the absence of transactions costs, and continue outperforming when considering transaction costs up to 2-3 basis points. To account for more illiquid assets, we also propose a turnover regularisation term which trains the network to factor in costs at run-time.</summary>
+    <category term="stat.ML" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.LG" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="q-fin.TR" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-04-09T21:06:55Z</published>
+    <arxiv:primary_category term="stat.ML"/>
+    <arxiv:journal_ref>The Journal of Financial Data Science, Fall 2019</arxiv:journal_ref>
+    <author>
+      <name>Bryan Lim</name>
+    </author>
+    <author>
+      <name>Stefan Zohren</name>
+    </author>
+    <author>
+      <name>Stephen Roberts</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2406.08742v1</id>
+    <title>DeepUnifiedMom: Unified Time-series Momentum Portfolio Construction via Multi-Task Learning with Multi-Gate Mixture of Experts</title>
+    <updated>2024-06-13T02:03:03Z</updated>
+    <link href="https://arxiv.org/abs/2406.08742v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2406.08742v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>This paper introduces DeepUnifiedMom, a deep learning framework that enhances portfolio management through a multi-task learning approach and a multi-gate mixture of experts. The essence of DeepUnifiedMom lies in its ability to create unified momentum portfolios that incorporate the dynamics of time series momentum across a spectrum of time frames, a feature often missing in traditional momentum strategies. Our comprehensive backtesting, encompassing diverse asset classes such as equity indexes, fixed income, foreign exchange, and commodities, demonstrates that DeepUnifiedMom consistently outperforms benchmark models, even after factoring in transaction costs. This superior performance underscores DeepUnifiedMom's capability to capture the full spectrum of momentum opportunities within financial markets. The findings highlight DeepUnifiedMom as an effective tool for practitioners looking to exploit the entire range of momentum opportunities. It offers a compelling solution for improving risk-adjusted returns and is a valuable strategy for navigating the complexities of portfolio management.</summary>
+    <category term="q-fin.CP" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-06-13T02:03:03Z</published>
+    <arxiv:comment>21 pages, 5 figures</arxiv:comment>
+    <arxiv:primary_category term="q-fin.CP"/>
+    <author>
+      <name>Joel Ong</name>
+    </author>
+    <author>
+      <name>Dorien Herremans</name>
+    </author>
+  </entry>
+</feed>
